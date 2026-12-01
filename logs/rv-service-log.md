@@ -13,8 +13,8 @@ Equipment bought for the trailer. Prices as paid, before tax unless noted. Model
 | 2026-11-23 | **Furrion Vision S+ backup camera system, 7 in display, infrared night vision** | Midwest RV Center, St. Louis MO | **$539.95** | Rear camera and 7 in monitor for the truck cab. Model no. to record. Check whether the trailer is pre-wired for Furrion (a rear-cap mount plate) |
 | 2026-11-23 | **Zero-G drinking water hose, 1/2 in x 50 ft** | Midwest RV Center, St. Louis MO | **$53.99** | Fresh-water hookup hose |
 | 2026-11-24 | Spare slide room controller | Midwest RV Center, St. Louis MO | $192.47 | See *Parts and repairs* |
-| 2026-11-23 | **Two Worthington Pro Grade 30 lb propane cylinders** | Tractor Supply | **$199.98** (2 at $99.99) | Replace the factory 20 lb pair. See *Modifications* |
-| | **Total** | | **$1,346.34** | 5 purchases |
+| 2026-11-23 | **Two Worthington Pro Grade 30 lb propane cylinders** | Tractor Supply | **$198.00** (2 at $99.00) | Replace the factory 20 lb pair. See *Modifications* |
+| | **Total** | | **$1,344.36** | 5 purchases |
 
 ## Parts and repairs
 
