@@ -14,7 +14,8 @@ Equipment bought for the trailer. Prices as paid, before tax unless noted. Model
 | 2026-11-23 | **Zero-G drinking water hose, 1/2 in x 50 ft** | Midwest RV Center, St. Louis MO | **$53.99** | Fresh-water hookup hose |
 | 2026-11-24 | Spare slide room controller | Midwest RV Center, St. Louis MO | $192.47 | See *Parts and repairs* |
 | 2026-11-23 | **Two Worthington Pro Grade 30 lb propane cylinders** | Tractor Supply | **$198.00** (2 at $99.00) | Replace the factory 20 lb pair. See *Modifications* |
-| | **Total** | | **$1,344.36** | 5 purchases |
+| 2026-12-01 | **Dicor butyl seal tape, two rolls:** BT-1834-1 (gray, 1/8 in x 3/4 in x 30 ft, $8.29) and BBT-3634-1 (black, 3/16 in x 3/4 in x 20 ft, $10.12) | Amazon (sold by Amazon.com) | **$18.41** | Ordered 1 Dec, due 3 Dec. For resealing the **city water inlet** flange: the factory sealed it with butyl putty tape. Use the gray 1/8 in roll for the inlet and keep the black one as a spare. Scrape off the old butyl, clean with mineral spirits, lay new tape inside the screw holes, and tighten until it squeezes out a little; no silicone. Chill the roll first so the backing peels cleanly. Check the inlet's round boss for a crack (a line visible in the owner's photo, probably a moulding seam) |
+| | **Total** | | **$1,362.77** | 6 purchases |
 
 ## Parts and repairs
 
