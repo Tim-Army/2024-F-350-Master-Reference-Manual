@@ -74,7 +74,9 @@ def rewrite_links(frag: str) -> str:
             # Local-only material: keep the path visible, but it is not a link.
             return 'href="#c13" class="local-ref"'
         return m.group(0)
-    return re.sub(r'href="([^"#][^"]*\.md[^"]*)"', sub, frag)
+    frag = re.sub(r'href="([^"#][^"]*\.md[^"]*)"', sub, frag)
+    # Chapters sit one folder down; the built page is at the repo root.
+    return frag.replace('src="../references/', 'src="references/')
 
 
 def promote_headings(frag: str, anchor: str) -> str:

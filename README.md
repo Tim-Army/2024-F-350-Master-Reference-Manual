@@ -122,6 +122,7 @@ VIN-specific ownership, towing, and service reference for a 2024 Ford F-350 Supe
 | | [A/C evaporator drain](chapters/11-troubleshooting.md#ac-evaporator-drain) |
 | **12** | **[3D-Printed Accessories](chapters/12-3d-printed-accessories.md)** |
 | | [Design library](chapters/12-3d-printed-accessories.md#design-library) |
+| | [Threaded 3-inch vent grills](chapters/12-3d-printed-accessories.md#threaded-3-inch-vent-grills) |
 | | [Design record template](chapters/12-3d-printed-accessories.md#design-record-template) |
 | **13** | **[Reference Documents](chapters/13-reference-documents.md)** |
 | | [Holdings](chapters/13-reference-documents.md#holdings) |
