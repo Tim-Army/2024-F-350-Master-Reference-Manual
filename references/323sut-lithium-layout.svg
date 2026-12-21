@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1400 1240" preserveAspectRatio="xMidYMid meet" font-family="Helvetica, Arial, sans-serif">
 <title>323SUT lithium install layout</title>
-<desc>Illustrated three-quarter view of the 323SUT front basement after the lithium upgrade: two Renogy Reserve Mini 314Ah batteries strapped on a rubber mat inside wood cleats, terminals facing the door; four equal 2 ft 2/0 cables over the battery tops to two Joinfworld 400 A bus bars on a plywood board on the back wall; a MidNite MNDC250 enclosure mounted sideways beside the board with its cover off, showing the 250 A main breaker and the MNEDC40 40 A breaker, brass cable glands, cushioned clamps, and the existing RV and DRIVEN cables. Roughly to scale; compartment shape and exact positions are illustrative.</desc>
+<desc>Illustrated three-quarter view of the 323SUT front basement after the lithium upgrade: two Renogy Reserve Mini 314Ah batteries strapped on a rubber mat inside wood cleats, terminals facing the door; four equal 2 ft 2/0 cables over the battery tops to two Joinfworld 400 A bus bars on a plywood board on the back wall; a MidNite MNDC250 enclosure mounted sideways beside the board with its cover off, showing the 250 A main breaker and the MNEDC20 20 A breaker, brass cable glands, cushioned clamps, and the existing RV and DRIVEN cables. Roughly to scale; compartment shape and exact positions are illustrative.</desc>
 <defs>
   <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecebe6"/><stop offset="1" stop-color="#dcdad2"/></linearGradient>
   <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9c5ba"/><stop offset="1" stop-color="#b9b4a8"/></linearGradient>
@@ -132,7 +132,7 @@
 <polygon points="1075.2,337.2 1075.2,253.5 1094.0,240.3 1094.0,324.0" fill="#0d0d0d" stroke="#000" stroke-width="1" stroke-linejoin="round" />
 <polygon points="945.6,253.5 1075.2,253.5 1094.0,240.3 964.4,240.3" fill="#4a4a4a" stroke="#000" stroke-width="1" stroke-linejoin="round" />
 <polygon points="945.6,337.2 1075.2,337.2 1075.2,253.5 945.6,253.5" fill="url(#brk)" stroke="#000" stroke-width="1" stroke-linejoin="round" />
-<text x="877.1" y="284.1" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" >40A</text>
+<text x="877.1" y="284.1" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="bold" >20A</text>
 <text x="1010.4" y="299.0" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold" >250A</text>
 <polygon points="861.5,319.6 861.5,307.5 866.0,304.4 866.0,316.5" fill="#8d9196" stroke="#6b6f74" stroke-width="1" stroke-linejoin="round" />
 <polygon points="850.7,307.5 861.5,307.5 866.0,304.4 855.2,304.4" fill="#e2e4e7" stroke="#6b6f74" stroke-width="1" stroke-linejoin="round" />
@@ -509,7 +509,7 @@
 <circle cx="70.0" cy="1049.0" r="11" fill="#185FA5"/>
 <text x="70.0" y="1053.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >4</text>
 <text x="90.0" y="1049.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Positive bus bar</text>
-<text x="90.0" y="1064.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >Joinfworld 400 A. Studs: 1 Battery 1 +, 2 Battery 2 +, 3 MNEDC40, 4 MNDC250</text>
+<text x="90.0" y="1064.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >Joinfworld 400 A. Studs: 1 Battery 1 +, 2 Battery 2 +, 3 MNEDC20, 4 MNDC250</text>
 <circle cx="70.0" cy="1080.0" r="11" fill="#185FA5"/>
 <text x="70.0" y="1084.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >5</text>
 <text x="90.0" y="1080.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Negative bus bar</text>
@@ -532,7 +532,7 @@
 <text x="755.0" y="971.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >50,000 A interrupt; the bank's on/off switch; studs 220 in-lb</text>
 <circle cx="735.0" cy="987.0" r="11" fill="#185FA5"/>
 <text x="735.0" y="991.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >10</text>
-<text x="755.0" y="987.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >MNEDC40, 40 A</text>
+<text x="755.0" y="987.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >MNEDC20, 20 A</text>
 <text x="755.0" y="1002.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >DRIVEN solar feed and its on/off switch; 1/4 in lugs; studs 30 in-lb</text>
 <circle cx="735.0" cy="1018.0" r="11" fill="#185FA5"/>
 <text x="735.0" y="1022.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >11</text>
