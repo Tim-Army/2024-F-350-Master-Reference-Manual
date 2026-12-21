@@ -11,7 +11,7 @@ Three windows, measured from the purchase date of **8 September 2026**. The road
 | **Immediate** | now - truck in hand | 19 | **$3,058.61** |
 | **Short-term** | by 7 December 2026 (90 days) | 24 | **$5,620.08** |
 | **Long-term** | by 13 October 2027 (400 days) | 15 | **$2,471.49** |
-| **Lithium Battery Project** | 323SUT house batteries - see [Lithium Battery Project](#lithium-battery-project) | 16 | **$2,466.91** |
+| **Lithium Battery Project** | 323SUT house batteries - see [Lithium Battery Project](#lithium-battery-project) | 17 | **$2,494.81** |
 | | | | |
 | Researching | unscheduled - see [Researching](#researching) | 7 | $929.98 |
 
@@ -126,12 +126,13 @@ Everything for the 323SUT's two-battery lithium bank, in one list: the batteries
 | [ISPINNER cushioned cable clamp kit](https://www.amazon.com/ISPINNER-Clamps-Assortment-Stainless-Cushion/dp/B07V2YBDS5), 52 pieces, 304 stainless with rubber lining, 1/4-3/4 in | **$14.59** | Electronics | **Received** (52 pieces: 12 x 1/4, 10 x 5/16, 10 x 3/8, 8 x 1/2, 8 x 5/8, 4 x 3/4 in; `IMG_2056`, `IMG_2138`; 19 Dec 2026) | P-clamps: 5/8 in on the RV main 2/0 cables near the MNDC250 and bus bar, 1/4 or 5/16 in on the DRIVEN 8 AWG leads; every 12-18 in and within 6 in of each lug |
 | Joinfworld 400A copper bus bar pair, 4 x 3/8 in studs, covers | **$35.98** | Electronics | **Received** (`IMG_2060`, `IMG_2142`; 19 Dec 2026) | Quantity 1 = red + black pair. Stud order on the [hookup diagram](https://tim-army.github.io/2024-F-350-Master-Reference-Manual/references/diagram-viewer.html?svg=323sut-lithium-wiring.svg) **Box label: BB400-T4M10S3-C-RB-2 - the studs are M10**, not 3/8 in. **Fit tested 20 Dec 2026 (owner photos): both a 2/0 x 3/8 in lug (Shirbly cable) and an 8 AWG SC10-10 lug (10 mm hole) sit flat over the M10 stud.** Not yet tested: how many lugs stack on one stud with a washer and nut. |
 | [MidNite Solar MNEDC40](https://www.midnitesolar.com/productPhoto.php?product_ID=197&productCat_ID=8) panel-mount breaker, 40 A / 150 VDC, 10,000 A interrupt rating | **$27.97** (Amazon, sold by Solar Energy Systems; free shipping) | Electronics | **Received 26 Nov 2026** (Carling CA1-X0-17-772-321-L; details in chapter 15) | DRIVEN solar controller battery lead; doubles as its on/off switch. **Replaces the Blue Sea 7138 ($94.42, saved for later) on 19 Nov 2026** - $66.45 less, and it mounts in one of the MNDC250's panel-mount slots, inside the box. 3/4 in wide, **1/4 in studs**, torque 30 in-lb, Type 1 (indoor) |
+| MidNite Solar MNEDC20 panel-mount breaker, 20 A / 150 VDC (Carling C-series), Amazon listing sold by STELLAVOLTA | **$27.90** (owner, ordered 21 Dec 2026; listing shipping $5.09, amount paid not confirmed) | Electronics | **Ordered 21 Dec 2026**; not yet received | **DRIVEN solar controller battery lead (F2/F3).** The Driven manual calls for **20 A** fuses at the controller output (F2) and the battery positive (F3) for one 200 W panel, so this replaces the MNEDC40 in that role; the 40 A MNEDC40 becomes a spare. 3/4 in wide, **1/4 in studs**, torque 30 in-lb, Type 1 (indoor); mounts in the MNDC250's panel slot |
 | RED WOLF 8 AWG ring lugs, **1/4 in** (M6) stud, 12-pack with adhesive heat shrink | **$11.99** | Electronics | **Received** (`IMG_2061`, `IMG_2137`; 19 Dec 2026) | Both ends of the MNEDC40 (red A and red B); the owned lugs are 5/16 in and 3/8 in **Two are needed** (one on each MNEDC40 stud); the rest are spare. The pack count isn't legible in the photos. |
 | Solsop 10-ton hydraulic crimper, 9 hex dies 12 AWG-2/0, with cable cutter | **$39.99** | Electronics | **Received** (`IMG_2057`, `IMG_2133`; 19 Dec 2026) | Crimps the 8 AWG lugs and, if the RV's main cables need new 3/8 in lugs, 2/0. **Dies are marked in mm2** - 8 AWG uses the 10 die, 2/0 about 70; a reviewer found the 2/0 die loose on Shirbly 2/0 and went one size up, so test-crimp scrap first The case label reads **YQK-70** (no Solsop name visible). |
 | Install Bay CUR838 ring lugs, 8 AWG, 3/8 in, 25-pack | **$11.08** | Electronics | **Received** (25-pack; `IMG_2059`, `IMG_2141`; 19 Dec 2026) | DRIVEN leads at the bus bars |
 | GOODTIMES battery box hold-down strap kit (2 straps each) x 2 | **$29.98** (2 x $14.99) | Electronics | **Received**; not photographed (owner, 19 Dec 2026) | Two kits, owner's choice (19 Nov 2026) |
 | 8 AWG wire red + black, 8 AWG 5/16 in lugs, heat shrink, crimper, wood, rubber mat |  | Electronics | Owned | Owner's stock |
-| **Phase total** | **$2,466.91** |  |  | *15 items priced* |
+| **Phase total** | **$2,494.81** |  |  | *16 items priced* |
 
 **Also on hand** (owner photos, 19 Dec 2026, `imports/Lithium Battery Material/`: `IMG_2054-2061`, `IMG_2131-2143`, `IMG_2149-2151`). Not priced here and not part of the phase total.
 
