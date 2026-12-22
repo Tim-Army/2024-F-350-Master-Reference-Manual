@@ -416,8 +416,8 @@
 <text x="268.1" y="98.2" font-size="12" text-anchor="end" fill="#2C2C2A" font-weight="bold" >to DRIVEN − and sub panel −</text>
 <text x="268.1" y="113.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >8 AWG black (one lead to negative stud 1)</text>
 <polygon points="289.5,133.2 303.5,133.2 296.5,120.2" fill="#444441"/>
-<text x="292.5" y="98.2" font-size="12" text-anchor="start" fill="#2C2C2A" font-weight="bold" >to RV 12 V system</text>
-<text x="292.5" y="113.2" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >main − (existing)</text>
+<text x="292.5" y="98.2" font-size="12" text-anchor="start" fill="#2C2C2A" font-weight="bold" >to chassis ground</text>
+<text x="292.5" y="113.2" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >2 AWG (replaced 6 AWG)</text>
 <polygon points="905.1,133.2 919.1,133.2 912.1,120.2" fill="#444441"/>
 <text x="912.1" y="98.2" font-size="12" text-anchor="middle" fill="#2C2C2A" font-weight="bold" >to DRIVEN DSLR-C40 +</text>
 <text x="912.1" y="113.2" font-size="11" text-anchor="middle" fill="#5F5E5A" font-weight="normal" >8 AWG red B</text>
@@ -530,7 +530,7 @@
 <circle cx="70.0" cy="1080.0" r="11" fill="#185FA5"/>
 <text x="70.0" y="1084.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >5</text>
 <text x="90.0" y="1080.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Negative bus bar</text>
-<text x="90.0" y="1095.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >Joinfworld 400 A. Studs: 1 DRIVEN + sub panel −, 2 RV main −, 3 Battery 1 −, 4 Battery 2 −</text>
+<text x="90.0" y="1095.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >Joinfworld 400 A. Studs: 1 DRIVEN + sub panel −, 2 chassis ground, 3 Battery 1 −, 4 Battery 2 −</text>
 <circle cx="70.0" cy="1111.0" r="11" fill="#185FA5"/>
 <text x="70.0" y="1115.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >6</text>
 <text x="90.0" y="1111.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Battery cables</text>
@@ -578,7 +578,7 @@
 <line x1="320" y1="1222" x2="354" y2="1222" stroke="#c62828" stroke-width="3.5" stroke-linecap="round"/>
 <text x="362.0" y="1226.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >8 AWG</text>
 <line x1="550" y1="1222" x2="584" y2="1222" stroke="#262626" stroke-width="5.5" stroke-linecap="round"/>
-<text x="592.0" y="1226.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >existing RV cable</text>
+<text x="592.0" y="1226.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >existing RV cable / chassis ground</text>
 <line x1="780" y1="1222" x2="814" y2="1222" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
 <text x="822.0" y="1226.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >optional ground</text>
 <text x="1330.0" y="1226.0" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >Wiring schematic: 323sut-lithium-wiring.svg</text>
