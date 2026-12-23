@@ -417,17 +417,17 @@
 <text x="268.1" y="113.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >8 AWG black (one lead to negative stud 1)</text>
 <polygon points="289.5,133.2 303.5,133.2 296.5,120.2" fill="#444441"/>
 <text x="292.5" y="98.2" font-size="12" text-anchor="start" fill="#2C2C2A" font-weight="bold" >to chassis ground</text>
-<text x="292.5" y="113.2" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >2 AWG (replaced 6 AWG)</text>
+<text x="292.5" y="113.2" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >2/0 (replaced 6 AWG)</text>
 <polygon points="905.1,133.2 919.1,133.2 912.1,120.2" fill="#444441"/>
 <text x="912.1" y="98.2" font-size="12" text-anchor="middle" fill="#2C2C2A" font-weight="bold" >to DRIVEN DSLR-C40 +</text>
-<text x="912.1" y="113.2" font-size="11" text-anchor="middle" fill="#5F5E5A" font-weight="normal" >8 AWG red B</text>
+<text x="912.1" y="113.2" font-size="11" text-anchor="middle" fill="#5F5E5A" font-weight="normal" >10 AWG red B</text>
 <polygon points="1154.7,133.2 1168.7,133.2 1161.7,120.2" fill="#444441"/>
 <text x="1168.7" y="98.2" font-size="12" text-anchor="end" fill="#2C2C2A" font-weight="bold" >to 12 V accessory sub panel +</text>
 <text x="1168.7" y="113.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >8 AWG red C</text>
 <polygon points="1320.9,133.2 1334.9,133.2 1327.9,120.2" fill="#444441"/>
-<text x="1333.9" y="83.2" font-size="12" text-anchor="end" fill="#2C2C2A" font-weight="bold" >to disconnect switch</text>
-<text x="1333.9" y="98.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >→ 120 A OPTIFUSE → WFCO</text>
-<text x="1333.9" y="113.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >main + (existing)</text>
+<text x="1333.9" y="83.2" font-size="12" text-anchor="end" fill="#2C2C2A" font-weight="bold" >to 120 A OPTIFUSE</text>
+<text x="1333.9" y="98.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >→ WFCO power center</text>
+<text x="1333.9" y="113.2" font-size="11" text-anchor="end" fill="#5F5E5A" font-weight="normal" >main + (new 2/0 red)</text>
 <text x="1332.0" y="716.6" font-size="11" text-anchor="end" fill="#2e7d32" font-weight="normal" >chassis (optional ground)</text>
 <rect x="1056.0" y="782.9" width="300" height="68" rx="6" fill="#ffffff" fill-opacity="0.92" stroke="#9aa0a6"/>
 <line x1="1169.8" y1="762.9" x2="1288.0" y2="782.9" stroke="#6b6f74" stroke-width="0.9"/>
@@ -554,11 +554,11 @@
 <circle cx="735.0" cy="1018.0" r="11" fill="#185FA5"/>
 <text x="735.0" y="1022.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >11</text>
 <text x="755.0" y="1018.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Brass cable glands</text>
-<text x="755.0" y="1033.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >One per cable: 3/4 in + reducing washers for 2/0, 1/2 in for 8 AWG</text>
+<text x="755.0" y="1033.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >One per cable: 3/4 in + reducing washers for 2/0, 1/2 in for 8 and 10 AWG</text>
 <circle cx="735.0" cy="1049.0" r="11" fill="#185FA5"/>
 <text x="735.0" y="1053.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >12</text>
-<text x="755.0" y="1049.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >RV main + (existing)</text>
-<text x="755.0" y="1064.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >To the red disconnect switch, 120 A OPTIFUSE and WFCO; check its lug size</text>
+<text x="755.0" y="1049.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >RV main + (new 2/0)</text>
+<text x="755.0" y="1064.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >To the 120 A OPTIFUSE and WFCO; 3/8 in lug at the breaker, 5/16 in at the OPTIFUSE</text>
 <circle cx="735.0" cy="1080.0" r="11" fill="#185FA5"/>
 <text x="735.0" y="1084.5" font-size="11.5" text-anchor="middle" fill="#ffffff" font-weight="bold" >13</text>
 <text x="755.0" y="1080.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Cushioned P-clamps</text>
@@ -572,7 +572,7 @@
 <text x="755.0" y="1142.0" font-size="12.5" text-anchor="start" fill="#2C2C2A" font-weight="bold" >Spare slot</text>
 <text x="755.0" y="1157.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >One free panel-mount slot for a future breaker (e.g. a solar controller)</text>
 <text x="755.0" y="1173.0" font-size="12.5" text-anchor="start" fill="#993C1D" font-weight="bold" >Before connecting</text>
-<text x="755.0" y="1188.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >All breakers + disconnect OFF · charge each battery full alone · DRIVEN set to 3.2-4 first</text>
+<text x="755.0" y="1188.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >All breakers OFF · charge each battery full alone · DRIVEN set to 3.2-4 first</text>
 <line x1="90" y1="1222" x2="124" y2="1222" stroke="#c62828" stroke-width="7" stroke-linecap="round"/>
 <text x="132.0" y="1226.0" font-size="11" text-anchor="start" fill="#5F5E5A" font-weight="normal" >2/0 cable</text>
 <line x1="320" y1="1222" x2="354" y2="1222" stroke="#c62828" stroke-width="3.5" stroke-linecap="round"/>

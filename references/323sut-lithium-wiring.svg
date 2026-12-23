@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 980 760" preserveAspectRatio="xMidYMid meet" font-family="Helvetica, Arial, sans-serif">
 <title>323SUT lithium battery hookup diagram</title>
-<desc>Two Renogy Reserve Mini 314Ah batteries wired in parallel with equal-length 2/0 cables to a positive and a negative 400 A bus bar. The positive bar feeds the MidNite MNDC250 enclosure's 250 A breaker (50,000 A interrupt), which feeds the RV's existing main positive (disconnect switch, 120 A breaker, WFCO power centre). The enclosure's internal breaker panel, fed from the 250 A breaker's output, also holds two 20 A MNEDC20 breakers, one for the DRIVEN DSLR-C40 solar controller and one for the 12 V accessory sub panel; neither uses a bus bar stud, so positive stud 3 is spare. The DRIVEN and sub panel negatives meet at the enclosure's negative bar, which has one wire to negative stud 1. The RV's negative return is a 2 AWG chassis ground cable on negative stud 2.</desc>
+<desc>Two Renogy Reserve Mini 314Ah batteries wired in parallel with equal-length 2/0 cables to a positive and a negative 400 A bus bar. The positive bar feeds the MidNite MNDC250 enclosure's 250 A breaker (50,000 A interrupt), which feeds the RV's existing main positive (120 A breaker, WFCO power center). The enclosure's internal breaker panel, fed from the 250 A breaker's output, also holds two 20 A MNEDC20 breakers, one for the DRIVEN DSLR-C40 solar controller and one for the 12 V accessory sub panel; neither uses a bus bar stud, so positive stud 3 is spare. The DRIVEN and sub panel negatives meet at the enclosure's negative bar, which has one wire to negative stud 1. The RV's negative return is a 2/0 chassis ground cable on negative stud 2.</desc>
 <rect width="980" height="760" fill="#ffffff"/>
 <text x="490" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#2C2C2A">323SUT lithium battery hookup</text>
 <text x="490" y="54" text-anchor="middle" font-size="12" fill="#5F5E5A">Front basement · 2 x Renogy Reserve Mini 314Ah in parallel · 12 V</text>
@@ -52,11 +52,10 @@
   <!-- RV system -->
   <rect x="680" y="76" width="260" height="120" rx="6" fill="#E6F1FB" stroke="#185FA5"/>
   <text x="810" y="98" font-weight="bold" fill="#0C447C">RV 12 V system (existing)</text>
-  <text x="810" y="118" font-size="11" fill="#185FA5">Red rotary disconnect switch</text>
-  <text x="810" y="134" font-size="11" fill="#185FA5">→ 120 A OPTIFUSE main breaker</text>
-  <text x="810" y="150" font-size="11" fill="#185FA5">→ WFCO WF-8930/50 fuses → loads</text>
-  <text x="810" y="170" font-size="11" fill="#185FA5">WFCO Auto Detect converter charges</text>
-  <text x="810" y="185" font-size="11" fill="#185FA5">via main + and chassis ground</text>
+  <text x="810" y="120" font-size="11" fill="#185FA5">120 A OPTIFUSE main breaker</text>
+  <text x="810" y="138" font-size="11" fill="#185FA5">→ WFCO WF-8930/50 fuses → loads</text>
+  <text x="810" y="164" font-size="11" fill="#185FA5">WFCO Auto Detect converter DC +</text>
+  <text x="810" y="180" font-size="11" fill="#185FA5">connects to the OPTIFUSE breaker</text>
   <!-- breaker -->
   <rect x="436" y="238" width="100" height="40" rx="6" fill="#FAECE7" stroke="#993C1D"/>
   <text x="486" y="253" font-size="12" font-weight="bold" fill="#712B13">MNEDC20</text>
@@ -120,23 +119,23 @@
 <!-- wire labels -->
 <g font-size="11" fill="#5F5E5A">
   <text x="420" y="140" text-anchor="middle">PV</text>
-  <text x="600" y="205">8 AWG red B</text><text x="306" y="219">8 AWG red (sub panel +)</text><text x="300" y="342" display="none"></text>
+  <text x="600" y="205">10 AWG red B</text><text x="306" y="219">8 AWG red (sub panel +)</text><text x="300" y="342" display="none"></text>
   <text x="440" y="304" font-size="9" fill="#993C1D">internal breaker panel, fed from the 250 A breaker output</text>
   <text x="748" y="326">2/0 red, 1 ft</text>
-  <text x="748" y="211">RV main + (existing)</text>
+  <text x="748" y="211">2/0 red, new (RV main +)</text>
   <text x="300" y="404" text-anchor="middle" fill="#993C1D">2/0 red, 2 ft</text>
   <text x="440" y="404" text-anchor="middle" fill="#993C1D">2/0 red, 2 ft</text>
   <text x="455" y="569" text-anchor="middle">2/0 black, 2 ft</text>
   <text x="665" y="578" text-anchor="middle">2/0 black, 2 ft</text>
   <text x="168" y="706">8 AWG black (box negative bar −)</text>
-  <text x="560" y="706" text-anchor="middle">Chassis ground, 2 AWG</text>
+  <text x="560" y="706" text-anchor="middle">Chassis ground, 2/0</text>
 </g>
 
 <!-- notes -->
 <rect x="655" y="404" width="285" height="150" rx="6" fill="#FFFFFF" stroke="#B4B2A9"/>
 <g font-size="11" fill="#2C2C2A">
   <text x="666" y="423" font-weight="bold">Before you connect</text>
-  <text x="666" y="441">1. MNDC250 breakers + disconnect OFF; cover panel.</text>
+  <text x="666" y="441">1. MNDC250 breakers OFF; cover solar panel.</text>
   <text x="666" y="457">2. Charge each battery full on its own first.</text>
   <text x="666" y="473">3. Set the DRIVEN to 3.2-4 before it sees lithium.</text>
   <text x="666" y="489">4. Flat washer under each nut; torque per manual.</text>
